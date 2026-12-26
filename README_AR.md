@@ -174,3 +174,4 @@
 - المؤلف: 恒烈 / Henglie / EternalBlaze.
 - الترخيص [Apache License 2.0](LICENSE)؛ المكونات المدمجة موضحة في [NOTICE](NOTICE).
 - Copyright © 2026 Henglie.
+- يسري [MITNC-1.1](LICENSE.MITNC) فقط على الإضافات الأصلية التي يملكها MiaoGua في هذا الفرع. تبقى تراخيص المشروع الأصلي ومكوّنات الجهات الأخرى دون تغيير.

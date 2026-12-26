@@ -174,3 +174,4 @@ ZIP32의 크기, 오프셋, 항목 수 범위를 넘으면 자동으로 ZIP64를
 - 작성자: 恒烈 / Henglie / EternalBlaze.
 - [Apache License 2.0](LICENSE) 적용. 내장 구성 요소는 [NOTICE](NOTICE)를 참조하세요.
 - Copyright © 2026 Henglie.
+- [MITNC-1.1](LICENSE.MITNC)은 이 포크에서 MiaoGua가 저작권을 보유한 독자적인 추가 부분에만 적용됩니다. 원본 프로젝트와 타사 구성 요소의 라이선스는 그대로 유지됩니다.

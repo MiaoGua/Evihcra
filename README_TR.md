@@ -174,3 +174,4 @@ Bu biraz tuhaf deney hoşunuza gittiyse Hakkında penceresindeki destek düğmes
 - Yazar: 恒烈 / Henglie / EternalBlaze.
 - [Apache License 2.0](LICENSE) lisanslıdır; gömülü bileşenler [NOTICE](NOTICE) içinde listelenir.
 - Copyright © 2026 Henglie.
+- [MITNC-1.1](LICENSE.MITNC) yalnızca bu çatalda hakları MiaoGua’ya ait olan özgün eklemeleri kapsar. Ana projenin ve üçüncü taraf bileşenlerinin lisansları değişmez.

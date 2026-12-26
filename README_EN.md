@@ -193,3 +193,4 @@ The complete package includes [`实验文件/`](实验文件/) (experiment files
 - Author: Henglie / EternalBlaze.
 - Licensed under [Apache License 2.0](LICENSE); embedded components are listed in [NOTICE](NOTICE).
 - Copyright © 2026 Henglie.
+- [MITNC-1.1](LICENSE.MITNC) covers only original additions owned by MiaoGua in this fork. Upstream and third-party licences remain unchanged.

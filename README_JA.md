@@ -174,3 +174,4 @@ ZIP32 のサイズ、オフセット、項目数の範囲を超えると ZIP64 �
 - 作者：恒烈 / Henglie / EternalBlaze。
 - [Apache License 2.0](LICENSE)。内蔵コンポーネントは [NOTICE](NOTICE) を参照。
 - Copyright © 2026 Henglie.
+- [MITNC-1.1](LICENSE.MITNC) は、このフォークで MiaoGua が著作権を持つ独自の追加部分にのみ適用されます。元のプロジェクトと第三者のコンポーネントのライセンスに変更はありません。

@@ -215,3 +215,4 @@ macOS 使用 AppKit 原生 `.app`，Intel / Apple Silicon 共用 Universal 包�
 - 作者：恒烈 / Henglie / EternalBlaze。
 - 项目采用 [Apache License 2.0](LICENSE)；内置开源组件见 [NOTICE](NOTICE)。
 - Copyright © 2026 Henglie.
+- 本 fork 中由 MiaoGua 独立创作并有权授权的新增内容适用 [MITNC-1.1](LICENSE.MITNC)。上游项目及第三方组件的许可保持不变。

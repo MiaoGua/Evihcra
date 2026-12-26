@@ -174,3 +174,4 @@ Si cette expérience un peu absurde vous plaît, le bouton de soutien dans la fe
 - Auteur : 恒烈 / Henglie / EternalBlaze.
 - Sous [Apache License 2.0](LICENSE) ; composants intégrés dans [NOTICE](NOTICE).
 - Copyright © 2026 Henglie.
+- La licence [MITNC-1.1](LICENSE.MITNC) couvre uniquement les ajouts originaux dont MiaoGua détient les droits dans ce fork. Les licences du projet amont et des composants tiers restent inchangées.
